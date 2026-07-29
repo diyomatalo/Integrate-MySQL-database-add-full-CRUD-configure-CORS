@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Products</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Products</h1>
+  <div id="product-list"></div>
+
+  <h2>Add / Edit Product</h2>
+  <form id="product-form">
+    <input type="hidden" id="productId" />
+    <label>SKU: <input type="text" id="sku" required /></label>
+    <label>Name: <input type="text" id="name" required /></label>
+    <label>Description: <input type="text" id="description" /></label>
+    <label>Price: <input type="number" id="price" step="0.01" required /></label>
+    <label>Category ID: <input type="number" id="categoryId" required /></label>
+    <label><input type="checkbox" id="isAvailable" checked /> Available</label>
+    <button type="submit" id="submitBtn">Add Product</button>
+    <button type="button" id="cancelBtn" style="display:none;">Cancel Edit</button>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>

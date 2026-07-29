@@ -1,0 +1,122 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 2rem;
+    background: #f4f5f7;
+    color: #222;
+  }
+  
+  h1 {
+    margin-bottom: 1.5rem;
+  }
+  
+  #product-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1.25rem;
+  }
+  
+  .product-card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  
+  .product-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  }
+  
+  .product-card h3 {
+    margin: 0 0 0.5rem;
+    font-size: 1.05rem;
+  }
+  
+  .product-card .sku {
+    font-size: 0.75rem;
+    color: #888;
+    margin-bottom: 0.5rem;
+  }
+  
+  .product-card .price {
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #2563eb;
+    margin-bottom: 0.75rem;
+  }
+  
+  .product-card .availability {
+    font-size: 0.8rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .product-card .availability.in-stock {
+    color: #16a34a;
+  }
+  
+  .product-card .availability.out-of-stock {
+    color: #dc2626;
+  }
+  
+  .product-card .actions {
+    display: flex;
+    gap: 0.5rem;
+  }
+  
+  .product-card button {
+    flex: 1;
+    padding: 0.4rem 0.6rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.85rem;
+  }
+  
+  .product-card .edit-btn {
+    background: #e5e7eb;
+  }
+  
+  .product-card .delete-btn {
+    background: #fee2e2;
+    color: #b91c1c;
+  }
+  
+  form {
+    margin-top: 2.5rem;
+    border-top: 2px solid #ddd;
+    padding-top: 1.5rem;
+    max-width: 320px;
+    background: #fff;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+  
+  form label {
+    display: block;
+    margin-bottom: 0.6rem;
+    font-size: 0.9rem;
+  }
+  
+  form input {
+    width: 100%;
+    padding: 0.4rem;
+    margin-top: 0.2rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+  }
+  
+  form button {
+    margin-top: 0.5rem;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 6px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+  }
